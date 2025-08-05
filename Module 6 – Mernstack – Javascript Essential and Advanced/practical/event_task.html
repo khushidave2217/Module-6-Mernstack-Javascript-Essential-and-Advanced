@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo"></div>
+    <script>
+        let a = document.createElement("button")
+        let txt = document.createTextNode("Click Me")
+        a.appendChild(txt)
+        document.getElementById("demo").append(a)
+        a.addEventListener("click",function(){
+            alert("Button Clicked!")
+        })
+    </script>
+</body>
+</html>
